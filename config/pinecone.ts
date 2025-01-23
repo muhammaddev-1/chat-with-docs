@@ -6,6 +6,10 @@ if (!process.env.PINECONE_INDEX_NAME) {
   throw new Error('Missing Pinecone index name in .env file');
 }
 
+if (!process.env.PINECONE_ENVIRONMENT) {
+  throw new Error('Missing Pinecone environment in .env file');
+}
+
 const PINECONE_INDEX_NAME = process.env.PINECONE_INDEX_NAME ?? '';
 
 const PINECONE_NAME_SPACE = 'example_namespace'; //namespace is optional for your vectors
